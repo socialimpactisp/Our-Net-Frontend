@@ -54,7 +54,7 @@ export default defineComponent({
             "What are your eligibility criteria for DE (Digital Equity) customer households?",
           value: `To be considered as a DE customer household, you must meet the following THREE criteria (1, 2 & 3):
           <ul class="block list-disc mt-4 pl-4 space-y-2">
-            <ol>1. You must not have had an active fibre internet connection for at least 1 month or 60 days, depending on your location.</ol>
+            <ol>1. You must not have had an active fibre internet connection for the minimum waiting period required in your area.</ol>
             <ol>Note: The waiting period is 1 month for Chorus Fibre, 60 days for Tuatahi Fibre, and 90 days for Northpower Fibre.</ol>
             <ol>2. You must have an ONT installed in your home - ONT stands for 'Optical Network Terminal' and is sometimes called a 'Fibre Box'. This is the little box that brings fibre internet into your home. If you are unsure whether or not you have an ONT in your home, we can normally check this for you from our side. The ONT allows you to receive our fast fibre internet services. The Wi-Fi router is connected to the ONT.</ol>
             <ol>3. You have a current Community Services Card, or a SuperGold Card combined with a Community Services Card.</ol>
