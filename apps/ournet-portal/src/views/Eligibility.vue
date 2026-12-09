@@ -77,8 +77,8 @@ export default defineComponent({
         },
         {
           title:
-            "What is a Digital Equity customer, and why can they access our low cost plans?"
-          value:
+      "What is a Digital Equity customer, and why can they access our low cost plans?",
+           value:
             "Our Net is a socially conscious organisation, striving to create meaningful impact in Aotearoa New Zealand through the provision of affordable fast internet to low income households.<br/><br/> For this reason, we offer affordable, low cost, fast internet services to eligible low income households (eligibility criteria and T's & C's apply). We refer to these customers as our 'Digital Equity' customers.",
           category: "General",
         },
